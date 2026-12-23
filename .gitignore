@@ -1,0 +1,16 @@
+﻿# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Data besar & data primer institusi (DILARANG masuk GitHub)
+verified/
+data/verified/
+*.tsv
+*.csv
+!results/*.csv
+
+# IDE
+.vscode/
+.idea/

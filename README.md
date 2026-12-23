@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+verified/
+verified.zip
+data/verified/
+*.tsv
+*.csv
+!results/*.csv
+.vscode/
+.idea/
